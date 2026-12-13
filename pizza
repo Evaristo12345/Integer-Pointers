@@ -20,3 +20,24 @@ int main() {
     std::cout << "Pepperoni order: " << pepperoniSlices << " slices | Counter spot: " << &pepperoniSlices << "\n";
     std::cout << "Cheese order:    " << cheeseSlices << " slices | Counter spot: " << &cheeseSlices << "\n";
     std::cout << "Pineapple order: " << pineappleSlices << " slices | Counter spot: " << &pineappleSlices << "\n";
+
+    std::cout << "\n--- Heated Pizza Warmer Locker's (Heap Memory) ---\n";
+    std::cout << "Ticket 1 points to Warmer #" << lockerTicket1 << " | Inside the warmer (*lockerTicket1): " << *lockerTicket1 << " slices\n";
+    std::cout << "Ticket 2 points to Warmer #" << lockerTicket2 << " | Inside the warmer (*lockerTicket2): " << *lockerTicket2 << " slices\n";
+    std::cout << "Ticket 3 points to Warmer #" << lockerTicket3 << " | Inside the warmer (*lockerTicket3): " << *lockerTicket3 << " slices\n";
+
+
+    delete lockerTicket1;
+    delete lockerTicket2;
+    delete lockerTicket3;
+
+
+    lockerTicket1 = nullptr;
+    lockerTicket2 = nullptr;
+    lockerTicket3 = nullptr;
+
+    std::cout << "\nThanks for dining at Pizzeria!.\n";
+
+    return 0;
+}
+
