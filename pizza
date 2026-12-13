@@ -11,3 +11,12 @@ int main() {
 
     std::cout << "How many Pineapple slices do you want? ";
     std::cin >> pineappleSlices;
+
+    int* lockerTicket1 = new int(pepperoniSlices);
+    int* lockerTicket2 = new int(cheeseSlices);
+    int* lockerTicket3 = new int(pineappleSlices);
+
+    std::cout << "\n--- Front Counter Sticky Notes (Stack Memory) ---\n";
+    std::cout << "Pepperoni order: " << pepperoniSlices << " slices | Counter spot: " << &pepperoniSlices << "\n";
+    std::cout << "Cheese order:    " << cheeseSlices << " slices | Counter spot: " << &cheeseSlices << "\n";
+    std::cout << "Pineapple order: " << pineappleSlices << " slices | Counter spot: " << &pineappleSlices << "\n";
