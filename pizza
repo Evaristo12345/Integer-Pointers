@@ -2,3 +2,12 @@
 
 int main() {
     int pepperoniSlices, cheeseSlices, pineappleSlices;
+    std::cout << "=== WELCOME TO PIZZERIA ===\n";
+    std::cout << "How many Pepperoni slices do you want? ";
+    std::cin >> pepperoniSlices;
+
+    std::cout << "How many Cheese slices do you want? ";
+    std::cin >> cheeseSlices;
+
+    std::cout << "How many Pineapple slices do you want? ";
+    std::cin >> pineappleSlices;
